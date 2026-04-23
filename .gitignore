@@ -40,6 +40,7 @@ htmlcov/
 Thumbs.db
 
 # Local data artifacts (keep folder structure, ignore heavy/generated files)
+data
 data/*.sqlite
 data/*.db
 data/*.sqlite3
