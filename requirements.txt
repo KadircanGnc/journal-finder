@@ -1,0 +1,11 @@
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+nltk>=3.8.1
+beautifulsoup4>=4.12.0
+networkx>=3.2.1
+matplotlib>=3.8.0
+
+# Notebook support
+jupyter>=1.0.0
+ipykernel>=6.29.0
